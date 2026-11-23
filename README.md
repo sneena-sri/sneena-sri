@@ -82,7 +82,6 @@ Analyzed subscription events, MRR, ARR, customer retention, churn, cohorts, plan
 - Product Analytics
 - Business Problem Solving
 - Python for Data Analysis
-- Hypothesis & A/B testing
 
 ---
 
